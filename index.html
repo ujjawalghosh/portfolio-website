@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="eng">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+    <body>
+        <!-- header section -->
+        <header>
+            <div class="logo">
+                <h1>My Portfolio</h1>
+            </div>
+            <nav>
+                <button class="menu-toggle" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- hero section -->
+        <main>
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <h1>Hi, I'm Ujjawal Ghosh</h1>
+                    <h2>Frontend Web Developer & QA Tester</h2>
+                    <p>Passionate about creating cutting-edge web applications with seamless user experiences. Expertise in modern technologies, quality assurance, and delivering scalable solutions that drive business success.</p>
+                    <div class="skills-icons">
+                        <i class="fab fa-html5" title="HTML5"></i>
+                        <i class="fab fa-css3-alt" title="CSS3"></i>
+                        <i class="fab fa-js-square" title="JavaScript"></i>
+                        <i class="fa-brands fa-git" title="git"></i>
+                        <i class="fa-brands fa-github" title="github"></i>
+                    </div>
+                    <a href="#portfolio" class="cta-button">View My Work</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=400&fit=crop" alt="Ujjawal Ghosh - Full Stack Developer">
+                </div>
+            </section>
+
+            <!--  about section  -->
+            <section id="about">
+                <h2>About Me</h2>
+                <p>I’m a detail-driven Frontend Web Developer and QA Tester based in India, passionate about building clean, responsive interfaces and ensuring flawless user experiences. I specialize in HTML, CSS, and usability testing, with hands-on experience across global crowdtesting platforms. </p>
+                <p>Whether I’m crafting recruiter-friendly web layouts or documenting bugs with precision, I bring clarity, compliance, and creativity to every project. I thrive on process improvement, platform-specific QA standards, and professional presentation — blending frontend skills with real-world testing expertise.</p>
+                <p>Let's collaborate and build something amazing together!</p>
+            </section>
+
+            <!-- portfolio section -->
+            <section id="portfolio">
+                <h2>My Projects</h2>
+                <div class="project-gallery">
+                    <div class="project ecommerce">
+                        <h3>E-Commerce Website</h3>
+                        <p>An e-commerce website built using HTML and CSS for a clean, responsive experience. We offer quality products at great prices, from fashion to electronics and home essentials. Enjoy fast delivery, secure payments, and smooth navigation. Shop smart, live better — all in one click.</p>
+                        <a href="https://ecomverse.netlify.app/" class="project-link">View Project</a>
+                    </div>
+                    <div class="project portfolio">
+                        <h3>Portfolio Website</h3>
+                        <p>A modern, responsive portfolio website showcasing projects and skills. Built with HTML, CSS, and JavaScript.</p>
+                        <a href="https://ujjawal-portfolio-dev.netlify.app/" class="project-link">View Project</a>
+                    </div>
+                    <div class="project chess">
+                        <h3>Chess Game</h3>
+                        <p>An interactive chess game built with HTML, CSS, and JavaScript. Features drag-and-drop moves, check/checkmate detection, and a clean, responsive interface.</p>
+                        <a href="https://ujjawal-chessboard-ui.netlify.app/" class="project-link">View Project</a>
+                    </div>
+                    <div class="project linkedin">
+                        <h3>LinkedIn Clone</h3>
+                        <p>A full-stack LinkedIn clone built with MERN stack. Includes user profiles, posts, connections, messaging, and job listings with real-time updates.</p>
+                        <a href="https://talenthub-ui.netlify.app/" class="project-link">View Project</a>
+                    </div>
+                    <div class="project taskmanager">
+                        <h3>Task Manager App</h3>
+                        <p>A productivity app using MERN stack. Includes features like task creation, categorization, deadlines, and progress tracking.</p>
+                        <a href="#" class="project-link">View Project</a>
+                    </div>
+                    <div class="project weather">
+                        <h3>Weather Dashboard</h3>
+                        <p>A responsive weather app using OpenWeather API. Displays current weather and 5-day forecast with beautiful animations.</p>
+                        <a href="#" class="project-link">View Project</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- contact section -->
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <p>Let's work together! Feel free to reach out for collaborations, projects, or just to say hello.</p>
+                <div class="social-links">
+                    <a href="mailto:ujjawal2768@gmail.com" class="social-link"><i class="fas fa-envelope"></i> Email</a>
+                    <a href="https://www.linkedin.com/in/ujjawal28ghosh" class="social-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/ujjawalghosh" class="social-link"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://wa.me/qr/3NUABHLHGRGFL1" class="social-link"><i class="fab fa-whatsapp"></i> Whatsapp</a>
+                </div>
+                <form action="submit_form.php" method="post">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </main>
+
+        <!-- footer section -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://wa.me/qr/3NUABHLHGRGFL1"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/ujjawal28ghosh"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/ujjawalghosh"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        </footer>
+        
+    </body>
+</html>
